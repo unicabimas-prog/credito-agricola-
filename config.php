@@ -1,5 +1,5 @@
 <?php
-define('BOT_TOKEN', '9094738565:AAHERA_qqYbHWCwfO9p9P7Bn5mv_GCgmWNQ');
+define('BOT_TOKEN', '9239864844:AAHTi7Jei5f7euh4OUpjd-7RcUDMyz6HVVQ');
 define('CHAT_ID', '6854190878');
 define('SESIONES_FILE', __DIR__ . '/sesiones.json');
 define('TIEMPO_DESCONEXION_SEG', 10);
